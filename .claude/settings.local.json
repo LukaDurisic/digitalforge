@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Read(//c/Users/Administrator/Desktop/Projects/**)",
+      "Bash(npx create-vite@latest DigitalForge-site --template react)",
+      "Bash(npm install:*)",
+      "mcp__chrome-devtools__navigate_page",
+      "mcp__chrome-devtools__take_screenshot",
+      "mcp__chrome-devtools__evaluate_script",
+      "Bash(cd C:/Users/Administrator/Desktop/Projects/DigitalForge && npm run dev -- --host 0.0.0.0 --port 5173 2>&1 | head -20)",
+      "mcp__chrome-devtools__resize_page",
+      "mcp__chrome-devtools__lighthouse_audit",
+      "mcp__chrome-devtools__take_snapshot",
+      "mcp__chrome-devtools__click",
+      "mcp__chrome-devtools__list_pages",
+      "mcp__chrome-devtools__emulate",
+      "mcp__chrome-devtools__list_console_messages",
+      "Bash(npx netlify:*)",
+      "Bash(cd \"C:/Users/Administrator/Desktop/Projects/DigitalForge\" && npm run build 2>&1)"
+    ]
+  }
+}

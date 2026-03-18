@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { ArrowRight, Zap, Bot, LayoutGrid } from "lucide-react";
+import { ArrowRight, Zap, Bot, LayoutGrid, Smartphone } from "lucide-react";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -166,15 +166,15 @@ function Hero() {
         </div>
 
         <h1 className="hero-line-1 text-offwhite font-bold tracking-tight text-5xl md:text-7xl lg:text-8xl leading-[0.95]">
-          Build the
+          Automate the
           <span className="hero-line-2 block font-serif italic text-signal text-6xl md:text-8xl lg:text-[10rem] leading-[0.9] mt-1">
-            System.
+            Future.
           </span>
         </h1>
 
         <p className="hero-desc text-offwhite/60 text-base md:text-lg max-w-xl mt-8 leading-relaxed font-light">
-          We design and build intelligent websites, automation systems, and
-          AI-powered solutions that help businesses grow faster. No templates.
+          We build AI-powered automation systems, high-performance websites,
+          and native mobile apps that help businesses scale faster. No templates.
           No shortcuts. Only precision-engineered digital infrastructure.
         </p>
 
@@ -457,21 +457,21 @@ function Features() {
 
   const features = [
     {
-      icon: <LayoutGrid size={20} />,
-      title: "High-Performance Web Design",
-      desc: "Modern, fast, conversion-focused websites that turn visitors into customers.",
-      component: <DiagnosticShuffler />,
-    },
-    {
-      icon: <Zap size={20} />,
-      title: "Smart Automation Systems",
-      desc: "We automate repetitive business processes to save time, reduce costs, and scale.",
+      icon: <Bot size={20} />,
+      title: "AI Automation",
+      desc: "Custom AI agents, workflow automation, and intelligent systems that eliminate manual work and scale your operations.",
       component: <TelemetryTypewriter />,
     },
     {
-      icon: <Bot size={20} />,
-      title: "AI-Powered Solutions",
-      desc: "Cutting-edge AI tools that help businesses work smarter and stay ahead.",
+      icon: <LayoutGrid size={20} />,
+      title: "Web Applications",
+      desc: "High-performance, conversion-focused web apps built for speed, scale, and seamless user experience.",
+      component: <DiagnosticShuffler />,
+    },
+    {
+      icon: <Smartphone size={20} />,
+      title: "Mobile Apps",
+      desc: "Native and cross-platform mobile applications that put your business in your customers' pockets.",
       component: <CursorScheduler />,
     },
   ];
@@ -489,10 +489,10 @@ function Features() {
         </span>
       </div>
       <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-8 md:mb-16">
-        Functional artifacts,
+        AI-first solutions,
         <br />
         <span className="font-serif italic text-signal">
-          not marketing fluff.
+          built to compound.
         </span>
       </h2>
 
@@ -570,20 +570,20 @@ function Philosophy() {
 
       <div className="relative z-10 max-w-5xl mx-auto">
         <p className="phil-line text-offwhite/40 text-lg md:text-2xl font-light leading-relaxed mb-8">
-          Most agencies focus on: templates, timelines, and deliverables. They
-          ship websites that look like every other website. They call it "done."
+          Most agencies ship static websites and call it a day. They don't
+          touch automation. They don't think in systems. That's not us.
         </p>
         <h2 className="text-offwhite text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.1]">
-          <span className="phil-line block mb-4">We focus on building</span>
+          <span className="phil-line block mb-4">We build AI systems</span>
           <span className="phil-line block font-serif italic text-5xl md:text-7xl lg:text-8xl leading-[0.95] text-signal">
-            digital infrastructure
+            that work for you
           </span>
-          <span className="phil-line block mt-2">that compounds.</span>
+          <span className="phil-line block mt-2">around the clock.</span>
         </h2>
 
         <p className="phil-line text-offwhite/30 text-sm md:text-base font-mono mt-12 max-w-2xl leading-relaxed">
-          Every system we build is engineered to generate returns — in speed,
-          conversions, and operational efficiency — long after launch day.
+          From intelligent automation to web and mobile apps — every system we
+          build is engineered to save time, cut costs, and scale without limits.
         </p>
       </div>
     </section>
@@ -730,13 +730,13 @@ function Protocol() {
     {
       num: "01",
       title: "Diagnose",
-      desc: "We audit your current systems, workflows, and digital presence. No assumptions — just data-driven analysis of what is working and what is leaking revenue.",
+      desc: "We audit your workflows, systems, and digital presence to identify where AI automation, web, and mobile solutions can drive the biggest impact.",
       visual: <RotatingGeometry />,
     },
     {
       num: "02",
       title: "Architect",
-      desc: "We design the system blueprint: conversion flows, automation logic, AI integration points. Every component engineered to compound results over time.",
+      desc: "We design the blueprint: AI automation pipelines, app architecture, and integration points. Every component engineered to compound results over time.",
       visual: <ScanningGrid />,
     },
     {
@@ -880,7 +880,8 @@ function Pricing() {
         </h2>
 
         <p className="pricing-reveal text-grey text-lg md:text-xl leading-relaxed mb-10">
-          Every business scales differently. Your solution should too.
+          Whether it's an AI automation system, a web app, or a mobile app —
+          your solution should fit your business, not the other way around.
         </p>
 
         <div className="pricing-reveal text-grey/80 text-base md:text-lg leading-[1.85] mb-12 max-w-xl mx-auto">
@@ -888,8 +889,8 @@ function Pricing() {
             We don't believe in one-size-fits-all packages.
           </p>
           <p className="mb-4">
-            Every project we take on is designed around your infrastructure,
-            automation needs, and growth objectives.
+            Every project is scoped around your automation needs, app
+            requirements, and growth objectives.
           </p>
           <p>
             Book a consultation and we'll walk through your goals, timeline, and
@@ -934,8 +935,8 @@ function Footer() {
               Digital<span className="text-signal">Forge</span>
             </h3>
             <p className="text-offwhite/60 text-sm leading-relaxed max-w-sm">
-              We design and build intelligent websites, automation systems, and
-              AI-powered solutions that help businesses grow faster.
+              AI automation, web apps, and mobile apps — precision-engineered
+              systems that help businesses scale faster.
             </p>
             <a
               href="mailto:meet.digitalforge@gmail.com"

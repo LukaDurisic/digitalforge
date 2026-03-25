@@ -9,7 +9,6 @@ headers = []
 publish = "C:\\Users\\Administrator\\Desktop\\Projects\\DigitalForge\\dist"
 publishOrigin = "ui"
 commandOrigin = "ui"
-base = "C:\\Users\\Administrator\\Desktop\\Projects\\DigitalForge"
 command = "npm run build"
 
 [build.environment]

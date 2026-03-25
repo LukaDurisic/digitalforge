@@ -17,7 +17,8 @@
       "mcp__chrome-devtools__emulate",
       "mcp__chrome-devtools__list_console_messages",
       "Bash(npx netlify:*)",
-      "Bash(cd \"C:/Users/Administrator/Desktop/Projects/DigitalForge\" && npm run build 2>&1)"
+      "Bash(cd \"C:/Users/Administrator/Desktop/Projects/DigitalForge\" && npm run build 2>&1)",
+      "Bash(npm run:*)"
     ]
   }
 }
